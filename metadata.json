@@ -1,0 +1,8 @@
+{
+  "name": "GoalEarn Customer & Market Intelligence Dashboard",
+  "description": "داشبورد هوشمندی مشتریان، قیف فروش و فرصت‌های بازار ایران برای گُل‌ اِرن با اتصال امن به شیت و تحلیل داده‌های پژوهش بازار",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
